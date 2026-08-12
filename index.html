@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIMPLEXPANEL — Vanilla SMP</title>
+<style>
+:root{--bg:#080c09;--panel:#101710;--panel2:#151e16;--line:#29382c;--text:#f2f6f2;--muted:#a4afa6;--green:#7ee35c;--green2:#b5f39d;--yellow:#ffd65a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+header{height:72px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#0c120d;position:sticky;top:0;z-index:10}.logo{font-size:23px;font-weight:900}.logo span{color:var(--green)}
+nav{display:flex;gap:8px}nav a{color:#c3cec5;text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:700}nav a:hover{background:#18231a;color:#fff}
+.hero{min-height:650px;display:flex;align-items:center;padding:80px 7%;background:radial-gradient(circle at 75% 40%,#315a2d 0,transparent 38%),linear-gradient(120deg,#080c09,#101a11)}.hero-inner{max-width:760px}.eyebrow{color:var(--green);font-weight:900;letter-spacing:2px}.hero h1{font-size:clamp(55px,9vw,105px);line-height:.9;margin:18px 0}.hero p{font-size:20px;line-height:1.7;color:#b5c0b7}.btn{display:inline-block;margin:12px 8px 0 0;padding:14px 20px;border-radius:9px;background:var(--green);color:#071006;text-decoration:none;font-weight:900}.btn.dark{background:#18231a;color:#e8efe9;border:1px solid #354738}
+.container{max-width:1180px;margin:auto;padding:0 7%}.section{padding:80px 0}.section-title{text-align:center;margin-bottom:45px}.section-title .small{color:var(--green);font-weight:900;letter-spacing:2px}.section-title h2{font-size:clamp(38px,6vw,62px);margin:10px 0}.section-title p{color:var(--muted);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#121a13,#0d130e);border:1px solid var(--line);border-radius:14px;padding:24px}.card h3{color:var(--green2);margin-top:0}.card p{color:#aeb9b0;line-height:1.6}.icon{font-size:35px}
+.server{background:#0b110c;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.ipbox{background:#111811;border:1px solid var(--line);border-radius:13px;padding:25px}.ip{font:700 20px monospace;color:var(--green2);word-break:break-all}.copy{padding:8px 11px;background:#1b291c;border:1px solid #3a513c;color:#fff;border-radius:7px;cursor:pointer}
+.rule{background:#101710;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:10px;padding:19px 20px;margin:11px 0;line-height:1.6;color:#b6c1b8}.rule b{color:#fff}.num{color:var(--green);font-weight:900}
+.rules-block{max-width:900px;margin:auto}.rule-section{margin-top:38px}.rule-section h3{font-size:25px;color:var(--green2);border-bottom:1px solid var(--line);padding-bottom:12px}
+.news{background:linear-gradient(120deg,#0e160f,#111a12)}footer{padding:38px 7%;border-top:1px solid var(--line);text-align:center;color:#7e8b80}
+@media(max-width:800px){header{height:auto;padding:16px 4%;flex-wrap:wrap;gap:10px}.container{padding:0 4%}.grid{grid-template-columns:1fr}.hero{min-height:570px;padding:70px 4%}nav{overflow:auto;width:100%}nav a{white-space:nowrap}.section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">⛏ <span>SIMPLEX</span>PANEL</div>
+<nav>
+<a href="#server">Сервер</a>
+<a href="#features">Возможности</a>
+<a href="#rules">Правила</a>
+<a href="#news">Новости</a>
+<a href="https://t.me/SIPMLEXPANEL_SMP" target="_blank">Telegram ↗</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="eyebrow">🌿 VANILLA SMP</div>
+<h1>SIMPLEXPANEL</h1>
+<p>Ванильный Minecraft-сервер с удобными функциями, честной игрой и постоянным развитием. Строй, исследуй, развивайся и создавай свою историю.</p>
+<a class="btn" href="#server">🎮 НАЧАТЬ ИГРАТЬ</a>
+<a class="btn dark" href="https://t.me/SIPMLEXPANEL_SMP" target="_blank">📢 TELEGRAM</a>
+</div>
+</section>
+
+<section id="server" class="section server">
+<div class="container">
+<div class="section-title"><div class="small">PLAY NOW</div><h2>Сервер</h2><p>Подключайся и начинай выживание.</p></div>
+<div class="grid">
+<div class="ipbox"><h3>☕ Java Edition</h3><p class="ip">play.simplexpanel.uk</p><button class="copy" onclick="copyIP('play.simplexpanel.uk')">Скопировать IP</button></div>
+<div class="ipbox"><h3>📱 Bedrock Edition</h3><p class="ip">play.simplexpanel.uk</p><p>Port: <b>19132</b></p><button class="copy" onclick="copyIP('play.simplexpanel.uk')">Скопировать IP</button></div>
+<div class="card"><div class="icon">⚙️</div><h3>Команды</h3><p>/rtp • /sit • /spin<br>🔜 Скоро /tpa и другие функции.</p></div>
+</div>
+</div>
+</section>
+
+<section id="features" class="section">
+<div class="container">
+<div class="section-title"><div class="small">SIMPLEXPANEL</div><h2>Что есть на сервере</h2><p>Основные возможности проекта.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🌿</div><h3>Vanilla Survival</h3><p>Классическое выживание без лишнего вмешательства в игровой процесс.</p></div>
+<div class="card"><div class="icon">🌍</div><h3>Открытый мир</h3><p>Исследуй мир, строй базы, создавай фермы и развивай свою территорию.</p></div>
+<div class="card"><div class="icon">🎮</div><h3>/rtp</h3><p>Быстрая случайная телепортация в мир для поиска нового места.</p></div>
+<div class="card"><div class="icon">🪑</div><h3>/sit</h3><p>Удобная косметическая команда для игроков.</p></div>
+<div class="card"><div class="icon">🌀</div><h3>/spin</h3><p>Дополнительная развлекательная функция.</p></div>
+<div class="card"><div class="icon">🔜</div><h3>Будущие обновления</h3><p>/tpa и другие новые команды будут добавляться по мере развития сервера.</p></div>
+</div>
+</div>
+</section>
+
+<section id="rules" class="section server">
+<div class="container">
+<div class="section-title"><div class="small">SERVER RULES</div><h2>ПРАВИЛА СЕРВЕРА</h2><p>Перед началом игры обязательно ознакомьтесь с правилами.</p></div>
+<div class="rules-block">
+
+<div class="rule-section"><h3>⚔️ 1. Поведение игроков</h3>
+<div class="rule"><span class="num">1.1</span> — <b>Оскорбления и токсичность.</b> Оскорбления, провокации и чрезмерный мат в сторону игроков — 3 кика как предупреждения → мут на 2 часа.</div>
+<div class="rule"><span class="num">1.2</span> — <b>Ломание домов.</b> Умышленное разрушение домов, баз и построек игроков — бан от 1 до 3 дней.</div>
+<div class="rule"><span class="num">1.3</span> — <b>PvP без согласия.</b> Нападение или убийство игрока без согласия обеих сторон — 2 предупреждения → бан от 1 до 3 дней.</div>
+<div class="rule"><span class="num">1.4</span> — <b>Воровство.</b> Кража ресурсов, предметов или вещей из чужих хранилищ — бан от 2 до 5 дней.</div>
+<div class="rule"><span class="num">1.5</span> — <b>Травля.</b> Систематическое преследование, провокации и травля игрока — мут от 2 часов / бан до 3 дней.</div>
+</div>
+
+<div class="rule-section"><h3>🏠 2. Территории и постройки</h3>
+<div class="rule"><span class="num">2.1</span> — <b>Ловушки.</b> Ловушки разрешены только на собственной базе. Запрещены на чужой территории, возле спавна и в местах общего пользования — бан от 1 до 3 дней.</div>
+<div class="rule"><span class="num">2.2</span> — <b>Порча территории.</b> Намеренное бессмысленное разрушение мира, поджоги лесов и массовая порча ландшафта — бан от 1 до 3 дней.</div>
+<div class="rule"><span class="num">2.3</span> — <b>Проникновение.</b> Запрещено специально проникать на явно обозначенную частную территорию с целью помешать владельцу — предупреждение / бан до 2 дней.</div>
+<div class="rule"><span class="num">2.4</span> — <b>Уничтожение ферм.</b> Запрещено намеренно ломать фермы, механизмы и постройки, необходимые игроку для развития — бан от 1 до 3 дней.</div>
+<div class="rule"><span class="num">2.5</span> — <b>Чужие животные.</b> Запрещено намеренно убивать прирученных животных или уничтожать чужие загоны — предупреждение / бан до 1 дня.</div>
+</div>
+
+<div class="rule-section"><h3>💬 3. Чат</h3>
+<div class="rule"><span class="num">3.1</span> — <b>Флуд и спам.</b> Многократная отправка одинаковых или бессмысленных сообщений — мут от 30 минут до 2 часов.</div>
+<div class="rule"><span class="num">3.2</span> — <b>Реклама.</b> Реклама других серверов, проектов или ресурсов без разрешения администрации — мут / бан от 1 до 7 дней.</div>
+<div class="rule"><span class="num">3.3</span> — <b>Провокации.</b> Целенаправленные попытки вызвать конфликт или мешать игрокам через чат — мут от 1 до 3 часов.</div>
+<div class="rule"><span class="num">3.4</span> — <b>Спам командами.</b> Запрещено намеренно использовать команды для создания помех другим игрокам — наказание определяется администрацией.</div>
+</div>
+
+<div class="rule-section"><h3>🛡️ 4. Честная игра</h3>
+<div class="rule"><span class="num">4.1</span> — <b>Читы.</b> Использование читов, запрещённых клиентов и программ для получения преимущества — перманентный бан.</div>
+<div class="rule"><span class="num">4.2</span> — <b>Баги и дюпы.</b> Использование ошибок игры или сервера для получения ресурсов или преимущества — бан от 3 до 7 дней + удаление полученной выгоды.</div>
+<div class="rule"><span class="num">4.3</span> — <b>Распространение читов.</b> Помощь другим игрокам в использовании читов или распространение запрещённых модификаций — бан от 7 дней до перманентного.</div>
+<div class="rule"><span class="num">4.4</span> — <b>Обход наказания.</b> Заход на сервер с другого аккаунта во время действующего наказания — дополнительный бан и увеличение основного срока.</div>
+<div class="rule"><span class="num">4.5</span> — <b>Нечестная торговля.</b> Мошенничество при договорённой сделке — бан от 2 до 5 дней.</div>
+</div>
+
+<div class="rule-section"><h3>👑 5. Администрация</h3>
+<div class="rule"><span class="num">5.1</span> — <b>Выдача себя за администрацию.</b> Запрещено выдавать себя за администратора или модератора — бан от 3 до 7 дней.</div>
+<div class="rule"><span class="num">5.2</span> — <b>Обман администрации.</b> Заведомо ложная информация при рассмотрении жалобы может привести к дополнительному наказанию.</div>
+<div class="rule"><span class="num">5.3</span> — <b>Неуважение к администрации.</b> Оскорбления и целенаправленная провокация администрации наказываются в соответствии с правилами чата.</div>
+<div class="rule"><span class="num">5.4</span> — <b>Решение администрации.</b> В спорных ситуациях администрация учитывает обстоятельства, масштаб нарушения и ущерб серверу. За повторные или особо серьёзные нарушения наказание может быть увеличено.</div>
+</div>
+
+<div class="rule-section"><h3>⚠️ 6. Общие положения</h3>
+<div class="rule"><span class="num">6.1</span> — Незнание правил не освобождает от ответственности.</div>
+<div class="rule"><span class="num">6.2</span> — Запрещено намеренно искать способы обхода правил и наказаний.</div>
+<div class="rule"><span class="num">6.3</span> — Администрация вправе изъять предметы и ресурсы, полученные через нарушение правил.</div>
+<div class="rule"><span class="num">6.4</span> — За повторные нарушения наказание может быть увеличено.</div>
+<div class="rule"><span class="num">6.5</span> — Главная цель правил — сохранить честную и комфортную игру для всех участников.</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="news" class="section news">
+<div class="container">
+<div class="section-title"><div class="small">LATEST</div><h2>Новости</h2><p>Следи за обновлениями проекта.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🏠</div><h3>Новый спавн</h3><p>На данный момент полностью готов новый спавн сервера.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>Новые команды</h3><p>Уже доступны /rtp, /sit и /spin. Скоро появится /tpa.</p></div>
+<div class="card"><div class="icon">📢</div><h3>Telegram</h3><p>Все свежие новости публикуются в нашем Telegram-канале.</p><a class="btn" href="https://t.me/SIPMLEXPANEL_SMP" target="_blank">Открыть канал</a></div>
+</div>
+</div>
+</section>
+
+<footer>SIMPLEXPANEL • Vanilla SMP<br><a href="https://t.me/SIPMLEXPANEL_SMP" style="color:#7ee35c">t.me/SIPMLEXPANEL_SMP</a></footer>
+<script>
+function copyIP(text){if(navigator.clipboard)navigator.clipboard.writeText(text);alert('Скопировано: '+text);}
+</script>
+</body>
+</html>
